@@ -5,13 +5,13 @@
 class Lazyagent < Formula
   desc "Lazygit-style TUI for skills, subagents, MCP servers, prompts and memory across Claude Code, Codex and Gemini CLI."
   homepage "https://github.com/mi-subbotin/lazyagent"
-  version "0.6.1"
+  version "0.7.0"
   license "Apache-2.0"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/mi-subbotin/lazyagent/releases/download/v0.6.1/lazyagent_0.6.1_darwin_amd64.tar.gz"
-    sha256 "4015f0dbf8d1c00300f09fd0dc65fe8e954c1d5e27741a0e1100c74fa362f974"
+    url "https://github.com/mi-subbotin/lazyagent/releases/download/v0.7.0/lazyagent_0.7.0_darwin_amd64.tar.gz"
+    sha256 "1be056a5f1a863ae8faa5aa8fb07e866a16b51b2454578637b6dd7843a1492db"
 
     define_method(:install) do
       bin.install "lazyagent"
@@ -21,8 +21,8 @@ class Lazyagent < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/mi-subbotin/lazyagent/releases/download/v0.6.1/lazyagent_0.6.1_darwin_arm64.tar.gz"
-    sha256 "bac73fe0e879936eec0dec635e5bc3fceff09a38cc30b3b0c01111b36a6277aa"
+    url "https://github.com/mi-subbotin/lazyagent/releases/download/v0.7.0/lazyagent_0.7.0_darwin_arm64.tar.gz"
+    sha256 "924d0c8f9b0db3b761d9dc9594ecd862b08b1eb0b458763697a488b324411e67"
 
     define_method(:install) do
       bin.install "lazyagent"
